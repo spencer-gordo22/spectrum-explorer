@@ -5,7 +5,23 @@
     "endMHz": 54,
     "services": ["amateur"],
     "allocation": "non-federal",
-    "notes": "6-meter amateur band. Amateur Radio (Part 97)."
+    "notes": "6-meter amateur band. Federal column has no allocation. Amateur Radio (97)."
+  },
+  {
+    "id": "54-72",
+    "startMHz": 54,
+    "endMHz": 72,
+    "services": ["broadcasting"],
+    "allocation": "non-federal",
+    "notes": "VHF TV broadcasting (channels 2-4). Federal 54-73 has no allocation. Parts 73, 74G, 74H. NG5, NG14, NG115, NG149."
+  },
+  {
+    "id": "74.8-75.2",
+    "startMHz": 74.8,
+    "endMHz": 75.2,
+    "services": ["aeronautical", "radionavigation"],
+    "allocation": "shared",
+    "notes": "Aeronautical radionavigation (ILS marker beacons at 75 MHz). Aviation (87). 5.180."
   },
   {
     "id": "88-108",
@@ -13,7 +29,7 @@
     "endMHz": 108,
     "services": ["broadcasting"],
     "allocation": "non-federal",
-    "notes": "FM radio broadcasting. Parts 73, 74L. US93, NG2, NG5."
+    "notes": "FM radio broadcasting. Federal column has no allocation. Parts 73, 74L. US93, NG2, NG5."
   },
   {
     "id": "108-117.975",
@@ -21,7 +37,15 @@
     "endMHz": 117.975,
     "services": ["aeronautical", "radionavigation"],
     "allocation": "shared",
-    "notes": "Aeronautical radionavigation (VOR, ILS localizer). Aviation (Part 87). 5.197A, US93."
+    "notes": "Aeronautical radionavigation (VOR, ILS localizer). Aviation (87). 5.197A, US93."
+  },
+  {
+    "id": "117.975-121.9375",
+    "startMHz": 117.975,
+    "endMHz": 121.9375,
+    "services": ["aeronautical", "mobile"],
+    "allocation": "shared",
+    "notes": "Aeronautical mobile (R): air traffic control voice, incl. 121.5 MHz emergency. Aviation (87). 5.111, 5.200, US26, US28, US36."
   },
   {
     "id": "144-148",
@@ -29,15 +53,31 @@
     "endMHz": 148,
     "services": ["amateur", "satellite"],
     "allocation": "non-federal",
-    "notes": "2-meter amateur band; amateur-satellite at 144-146. Amateur Radio (Part 97). US340."
+    "notes": "2-meter amateur band; amateur-satellite at 144-146. Federal column has no allocation. Amateur Radio (97)."
   },
   {
     "id": "156.2475-157.0375",
     "startMHz": 156.2475,
     "endMHz": 157.0375,
-    "services": ["maritime", "mobile"],
+    "services": ["maritime", "mobile", "satellite"],
+    "allocation": "shared",
+    "notes": "VHF marine band. Mostly non-federal maritime mobile; the DSC (156.525), Ch. 16 distress (156.8) and AIS satellite sub-bands are allocated to both. Parts 25, 80, 87. 5.226, US52, US266."
+  },
+  {
+    "id": "222-225",
+    "startMHz": 222,
+    "endMHz": 225,
+    "services": ["amateur"],
     "allocation": "non-federal",
-    "notes": "VHF marine band, includes Ch. 16 distress/calling at 156.8 MHz and AIS. Maritime (Part 80)."
+    "notes": "1.25-meter amateur band. Federal column has no allocation. Amateur Radio (97)."
+  },
+  {
+    "id": "406-406.1",
+    "startMHz": 406,
+    "endMHz": 406.1,
+    "services": ["satellite", "mobile"],
+    "allocation": "shared",
+    "notes": "Mobile-satellite (Earth-to-space): emergency beacons (EPIRBs, ELTs, PLBs). Parts 80V, 87F, 95. 5.266, 5.267."
   },
   {
     "id": "420-450",
@@ -45,7 +85,7 @@
     "endMHz": 450,
     "services": ["radiolocation", "amateur"],
     "allocation": "shared",
-    "notes": "Federal radiolocation primary; amateur secondary (70 cm band). Parts 90, 95I, 97. G2, G129, US270."
+    "notes": "Federal radiolocation primary; non-federal amateur secondary (70 cm band). Parts 90, 95I, 97. G2, G129, US270."
   },
   {
     "id": "470-512",
@@ -53,7 +93,7 @@
     "endMHz": 512,
     "services": ["broadcasting", "fixed", "mobile"],
     "allocation": "non-federal",
-    "notes": "UHF TV broadcasting with land mobile (T-band). Parts 22, 73, 74, 90."
+    "notes": "UHF TV broadcasting, fixed and land mobile. Federal 470-608 has no allocation. Parts 22, 73, 74G, 74H, 90. NG5, NG14, NG66, NG115, NG149."
   },
   {
     "id": "608-614",
@@ -61,7 +101,15 @@
     "endMHz": 614,
     "services": ["radio-astronomy", "mobile"],
     "allocation": "shared",
-    "notes": "Radio astronomy; land mobile for medical telemetry (WMTS). Part 95. US74, US246."
+    "notes": "Radio astronomy; land mobile for medical telemetry and telecommand. Personal Radio (95). US74, US246."
+  },
+  {
+    "id": "902-928",
+    "startMHz": 902,
+    "endMHz": 928,
+    "services": ["radiolocation"],
+    "allocation": "federal",
+    "notes": "Federal radiolocation. Non-federal column has no allocation, but the band hosts unlicensed/ISM use and the 33 cm amateur band under Parts 15, 18, 90, 97. 5.150, US218, US267, US275, G59."
   },
   {
     "id": "960-1164",
@@ -69,7 +117,23 @@
     "endMHz": 1164,
     "services": ["aeronautical", "radionavigation", "mobile"],
     "allocation": "shared",
-    "notes": "Aeronautical radionavigation (DME, TACAN) and aeronautical mobile (R). Aviation (Part 87). US78, US224."
+    "notes": "Aeronautical radionavigation (DME, TACAN) and aeronautical mobile (R). Aviation (87). 5.327A, 5.328, 5.328AA, US78, US224."
+  },
+  {
+    "id": "1215-1240",
+    "startMHz": 1215,
+    "endMHz": 1240,
+    "services": ["radiolocation", "radionavigation", "satellite"],
+    "allocation": "shared",
+    "notes": "Federal primary: radiolocation, radionavigation-satellite (GPS L2), earth exploration-satellite, space research. Non-federal secondary: earth exploration-satellite, space research. 5.332, G56, G132."
+  },
+  {
+    "id": "1400-1427",
+    "startMHz": 1400,
+    "endMHz": 1427,
+    "services": ["radio-astronomy"],
+    "allocation": "shared",
+    "notes": "Passive band (no transmissions): radio astronomy (hydrogen line, 1420 MHz), earth exploration-satellite and space research (passive). 5.341, US74, US246."
   },
   {
     "id": "1559-1610",
@@ -77,6 +141,22 @@
     "endMHz": 1610,
     "services": ["aeronautical", "radionavigation", "satellite"],
     "allocation": "shared",
-    "notes": "Radionavigation-satellite, including GPS L1 (1575.42 MHz). Aviation (Part 87). US208, US260."
+    "notes": "Aeronautical radionavigation and radionavigation-satellite, including GPS L1 (1575.42 MHz). Aviation (87). 5.341, US85, US208, US260."
+  },
+  {
+    "id": "2400-2483.5",
+    "startMHz": 2400,
+    "endMHz": 2483.5,
+    "services": ["amateur", "fixed", "mobile", "radiolocation"],
+    "allocation": "non-federal",
+    "notes": "Wi-Fi/ISM band. Non-federal amateur (2400-2450) and fixed/mobile (2450-2483.5); federal has only secondary radiolocation at 2417-2450. Parts 15, 18, 74F, 90, 97, 101. 5.150, 5.282, US41."
+  },
+  {
+    "id": "2700-2900",
+    "startMHz": 2700,
+    "endMHz": 2900,
+    "services": ["aeronautical", "radionavigation", "radiolocation"],
+    "allocation": "federal",
+    "notes": "Federal meteorological aids and aeronautical radionavigation (airport surveillance and NEXRAD weather radar); radiolocation secondary. Non-federal column has no allocation. Aviation (87). 5.337, 5.423, US18, G2, G15."
   }
 ]
