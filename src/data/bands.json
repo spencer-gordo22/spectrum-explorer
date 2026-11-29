@@ -61,7 +61,7 @@
     "endMHz": 157.0375,
     "services": ["maritime", "mobile", "satellite"],
     "allocation": "shared",
-    "notes": "VHF marine band. Mostly non-federal maritime mobile; the DSC (156.525), Ch. 16 distress (156.8) and AIS satellite sub-bands are allocated to both. Parts 25, 80, 87. 5.226, US52, US266."
+    "notes": "VHF marine band. Mostly non-federal maritime mobile; the DSC (156.525), Ch. 16 distress (156.8) and AIS satellite sub-bands are allocated to both. Parts 25, 80, 87. 5.111, 5.226, US52, US227, US266, NG22, NG124."
   },
   {
     "id": "222-225",
@@ -109,7 +109,7 @@
     "endMHz": 928,
     "services": ["radiolocation"],
     "allocation": "federal",
-    "notes": "Federal radiolocation. Non-federal column has no allocation, but the band hosts unlicensed/ISM use and the 33 cm amateur band under Parts 15, 18, 90, 97. 5.150, US218, US267, US275, G59."
+    "notes": "Federal radiolocation. Non-federal column has no allocation, but the band hosts unlicensed/ISM use and the 33 cm amateur band under Parts 15, 18, 90, 97. 5.150, US218, US267, US275, G11, G59."
   },
   {
     "id": "960-1164",
@@ -131,7 +131,7 @@
     "id": "1400-1427",
     "startMHz": 1400,
     "endMHz": 1427,
-    "services": ["radio-astronomy"],
+    "services": ["radio-astronomy", "satellite"],
     "allocation": "shared",
     "notes": "Passive band (no transmissions): radio astronomy (hydrogen line, 1420 MHz), earth exploration-satellite and space research (passive). 5.341, US74, US246."
   },
@@ -148,8 +148,8 @@
     "startMHz": 2400,
     "endMHz": 2483.5,
     "services": ["amateur", "fixed", "mobile", "radiolocation"],
-    "allocation": "non-federal",
-    "notes": "Wi-Fi/ISM band. Non-federal amateur (2400-2450) and fixed/mobile (2450-2483.5); federal has only secondary radiolocation at 2417-2450. Parts 15, 18, 74F, 90, 97, 101. 5.150, 5.282, US41."
+    "allocation": "shared",
+    "notes": "Wi-Fi/ISM band. Non-federal amateur (2400-2450) and fixed/mobile (2450-2483.5); federal has only secondary radiolocation at 2417-2450. Parts 15, 18, 74F, 90, 97, 101. 5.150, 5.282, US41, G2, G122."
   },
   {
     "id": "2700-2900",
