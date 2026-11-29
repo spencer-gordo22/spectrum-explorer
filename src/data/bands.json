@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "id": "50-54",
+    "startMHz": 50,
+    "endMHz": 54,
+    "services": ["amateur"],
+    "allocation": "non-federal",
+    "notes": "6-meter amateur band. Amateur Radio (Part 97)."
+  },
+  {
+    "id": "88-108",
+    "startMHz": 88,
+    "endMHz": 108,
+    "services": ["broadcasting"],
+    "allocation": "non-federal",
+    "notes": "FM radio broadcasting. Parts 73, 74L. US93, NG2, NG5."
+  },
+  {
+    "id": "108-117.975",
+    "startMHz": 108,
+    "endMHz": 117.975,
+    "services": ["aeronautical", "radionavigation"],
+    "allocation": "shared",
+    "notes": "Aeronautical radionavigation (VOR, ILS localizer). Aviation (Part 87). 5.197A, US93."
+  },
+  {
+    "id": "144-148",
+    "startMHz": 144,
+    "endMHz": 148,
+    "services": ["amateur", "satellite"],
+    "allocation": "non-federal",
+    "notes": "2-meter amateur band; amateur-satellite at 144-146. Amateur Radio (Part 97). US340."
+  },
+  {
+    "id": "156.2475-157.0375",
+    "startMHz": 156.2475,
+    "endMHz": 157.0375,
+    "services": ["maritime", "mobile"],
+    "allocation": "non-federal",
+    "notes": "VHF marine band, includes Ch. 16 distress/calling at 156.8 MHz and AIS. Maritime (Part 80)."
+  },
+  {
+    "id": "420-450",
+    "startMHz": 420,
+    "endMHz": 450,
+    "services": ["radiolocation", "amateur"],
+    "allocation": "shared",
+    "notes": "Federal radiolocation primary; amateur secondary (70 cm band). Parts 90, 95I, 97. G2, G129, US270."
+  },
+  {
+    "id": "470-512",
+    "startMHz": 470,
+    "endMHz": 512,
+    "services": ["broadcasting", "fixed", "mobile"],
+    "allocation": "non-federal",
+    "notes": "UHF TV broadcasting with land mobile (T-band). Parts 22, 73, 74, 90."
+  },
+  {
+    "id": "608-614",
+    "startMHz": 608,
+    "endMHz": 614,
+    "services": ["radio-astronomy", "mobile"],
+    "allocation": "shared",
+    "notes": "Radio astronomy; land mobile for medical telemetry (WMTS). Part 95. US74, US246."
+  },
+  {
+    "id": "960-1164",
+    "startMHz": 960,
+    "endMHz": 1164,
+    "services": ["aeronautical", "radionavigation", "mobile"],
+    "allocation": "shared",
+    "notes": "Aeronautical radionavigation (DME, TACAN) and aeronautical mobile (R). Aviation (Part 87). US78, US224."
+  },
+  {
+    "id": "1559-1610",
+    "startMHz": 1559,
+    "endMHz": 1610,
+    "services": ["aeronautical", "radionavigation", "satellite"],
+    "allocation": "shared",
+    "notes": "Radionavigation-satellite, including GPS L1 (1575.42 MHz). Aviation (Part 87). US208, US260."
+  }
+]
