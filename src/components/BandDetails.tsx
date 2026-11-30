@@ -1,4 +1,3 @@
-// TODO: implement BandDetails
 import type { Band } from "../types/band";
 
 type Props = {

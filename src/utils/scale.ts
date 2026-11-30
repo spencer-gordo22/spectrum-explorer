@@ -1,4 +1,3 @@
-// TODO: log-scale frequency to x position
 const MIN_MHZ = 30;
 const MAX_MHZ = 3000;
 
