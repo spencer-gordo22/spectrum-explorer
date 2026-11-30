@@ -158,5 +158,29 @@
     "services": ["aeronautical", "radionavigation", "radiolocation"],
     "allocation": "federal",
     "notes": "Federal meteorological aids and aeronautical radionavigation (airport surveillance and NEXRAD weather radar); radiolocation secondary. Non-federal column has no allocation. Aviation (87). 5.337, 5.423, US18, G2, G15."
+  },
+  {
+  "id": "225-328.6",
+  "startMHz": 225,
+  "endMHz": 328.6,
+  "services": ["fixed", "mobile", "satellite"],
+  "allocation": "federal",
+  "notes": "Military UHF: fixed and mobile limited to military services (G27); mobile-satellite primary at 235-322 for military operations (G100). Non-federal column has no allocation."
+  },
+  {
+    "id": "328.6-335.4",
+    "startMHz": 328.6,
+    "endMHz": 335.4,
+    "services": ["aeronautical", "radionavigation"],
+    "allocation": "shared",
+    "notes": "Aeronautical radionavigation (ILS glide slope). Aviation (87). 5.258."
+  },
+  {
+    "id": "335.4-399.9",
+    "startMHz": 335.4,
+    "endMHz": 399.9,
+    "services": ["fixed", "mobile", "satellite"],
+    "allocation": "federal",
+    "notes": "Military land mobile and air-ground-air communications; fixed and mobile limited to military services (G27); mobile-satellite primary for military operations (G100). Non-federal column has no allocation."
   }
 ]

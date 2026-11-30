@@ -15,7 +15,7 @@ The FCC publishes who can use which frequencies as a long table that's hard to r
 
 ## Data
 
-From the [FCC Online Table of Frequency Allocations](https://www.fcc.gov/engineering-technology/policy-and-rules-division/radio-spectrum-allocation/general/table-frequency) (47 CFR 2.106). 20 bands are entered into `src/data/bands.json` and checked against the source with AI assistance. Each band's notes include the relevant FCC footnotes and rule parts.
+From the [FCC Online Table of Frequency Allocations](https://www.fcc.gov/engineering-technology/policy-and-rules-division/radio-spectrum-allocation/general/table-frequency) (47 CFR 2.106). 23 bands are entered into `src/data/bands.json` and checked against the source with AI assistance. Each band's notes include the relevant FCC footnotes and rule parts.
 
 "Shared" means the band has allocations in both the federal and non-federal columns of the table.
 
