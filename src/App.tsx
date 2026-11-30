@@ -10,7 +10,7 @@ function App() {
       <ul>
         {bands.map((band) => (
           <li key={band.id}>
-            {band.startMHz}–{band.endMHz} MHz · {band.allocation} · {band.services.join(", ")}
+            {band.startMHz}-{band.endMHz} MHz · {band.allocation} · {band.services.join(", ")}
           </li>
         ))}
       </ul>
