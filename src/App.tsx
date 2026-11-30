@@ -13,7 +13,7 @@ function App() {
   return (
     <div>
       <h1>Spectrum Explorer</h1>
-      <SpectrumChart bands={bands} onSelect={setSelectedBand} />
+      <SpectrumChart bands={bands} selectedId={selectedBand?.id ?? null} onSelect={setSelectedBand} />
       <Legend />
       <BandDetails band={selectedBand} />
     </div>

@@ -4,6 +4,7 @@ import { COLORS } from "../utils/colors";
 
 type Props = {
   bands: Band[];
+  selectedId: string | null;
   onSelect: (band: Band) => void;
 };
 
@@ -18,7 +19,7 @@ const TICKS = [
   { mhz: 3000, label: "3 GHz" },
 ];
 
-function SpectrumChart({ bands, onSelect }: Props) {
+function SpectrumChart({ bands, selectedId, onSelect }: Props) {
   return (
     <svg width={WIDTH} height={HEIGHT}>
       <rect x={0} y={10} width={WIDTH} height={60} fill="#fff" />
@@ -33,6 +34,7 @@ function SpectrumChart({ bands, onSelect }: Props) {
             width={width}
             height={60}
             fill={COLORS[band.allocation]}
+            opacity={selectedId === null || band.id === selectedId ? 1 : 0.3}
             onClick={() => onSelect(band)}
             style={{ cursor: "pointer" }}
           />
