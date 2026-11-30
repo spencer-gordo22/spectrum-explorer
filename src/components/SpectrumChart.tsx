@@ -1,5 +1,6 @@
-import type { Band, Allocation } from "../types/band";
+import type { Band } from "../types/band";
 import { scaleX } from "../utils/scale";
+import { COLORS } from "../utils/colors";
 
 type Props = {
   bands: Band[];
@@ -8,12 +9,6 @@ type Props = {
 
 const WIDTH = 800;
 const HEIGHT = 100;
-
-const COLORS: Record<Allocation, string> = {
-  federal: "#D85A30",
-  "non-federal": "#1D9E75",
-  shared: "#7F77DD",
-};
 
 const TICKS = [
   { mhz: 30, label: "30 MHz" },
