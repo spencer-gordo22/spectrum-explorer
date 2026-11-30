@@ -1,4 +1,3 @@
-// TODO: define Band type
 export type Service =
   | "mobile"
   | "fixed"
