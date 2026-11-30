@@ -22,10 +22,10 @@ const TICKS = [
 function SpectrumChart({ bands, selectedId, onSelect }: Props) {
   return (
     <svg width={WIDTH} height={HEIGHT}>
-      <rect x={0} y={10} width={WIDTH} height={60} fill="#fff" />
+      <rect x={0} y={10} width={WIDTH} height={60} fill="#000" />
       {bands.map((band) => {
         const x = scaleX(band.startMHz, WIDTH);
-        const width = scaleX(band.endMHz, WIDTH) - scaleX(band.startMHz, WIDTH);
+        const width = Math.max(scaleX(band.endMHz, WIDTH) - x, 3);
         return (
           <rect
             key={band.id}
