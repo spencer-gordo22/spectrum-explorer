@@ -41,12 +41,12 @@ function SpectrumChart({ bands, onSelect }: Props) {
         const x = scaleX(tick.mhz, WIDTH);
         return (
           <g key={tick.mhz}>
-            <line x1={x} y1={72} x2={x} y2={78} stroke="#888" />
+            <line x1={x} y1={72} x2={x} y2={78} stroke="currentColor" />
             <text
               x={x}
               y={94}
               fontSize={12}
-              fill="#888"
+              fill="currentColor"
               textAnchor={i === 0 ? "start" : i === TICKS.length - 1 ? "end" : "middle"}
             >
               {tick.label}
