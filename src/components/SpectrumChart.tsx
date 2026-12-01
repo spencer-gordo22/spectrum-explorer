@@ -5,7 +5,7 @@ import { COLORS } from "../utils/colors";
 type Props = {
   bands: Band[];
   selectedId: string | null;
-  onSelect: (band: Band) => void;
+  onSelect: (band: Band | null) => void;
 };
 
 const WIDTH = 800;
@@ -22,7 +22,7 @@ const TICKS = [
 function SpectrumChart({ bands, selectedId, onSelect }: Props) {
   return (
     <svg viewBox={`0 0 ${WIDTH} ${HEIGHT}`} width="100%">
-      <rect x={0} y={10} width={WIDTH} height={60} fill="#eeeeee" />
+      <rect x={0} y={10} width={WIDTH} height={60} fill="#eeeeee" onClick={() => onSelect(null)}/>
       {bands.map((band) => {
         const x = scaleX(band.startMHz, WIDTH);
         const width = Math.max(scaleX(band.endMHz, WIDTH) - x, 3);
