@@ -1,5 +1,7 @@
 # Spectrum Explorer
 
+![CI](https://github.com/spencer-gordo22/spectrum-explorer/actions/workflows/ci.yml/badge.svg)
+
 Interactive chart of US radio frequency allocations from 30 MHz to 3 GHz.
 
 Live: https://spectrum-explorer-omega.vercel.app
