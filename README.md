@@ -6,8 +6,7 @@ Live: https://spectrum-explorer-omega.vercel.app
 
 ![Spectrum Explorer](screenshot.png)
 
-Working now: the log-scale chart, filter by service, frequency search, click a band for details, selected-band highlight, and the allocation legend. Next: tests and more bands.
-
+Working now: the log-scale chart, filter by service, frequency search, click a band for details, selected-band highlight, and the allocation legend, Tested with Vitest. Next: parsing the full FCC table automatically.
 ## About
 
 The FCC publishes who can use which frequencies as a long table that's hard to read. This turns part of it into a chart you can click through to see what's in a band, whether it's federal, non-federal, or shared, and what's at a given frequency.
